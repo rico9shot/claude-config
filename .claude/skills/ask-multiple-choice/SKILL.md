@@ -15,3 +15,11 @@ Whenever you need input from the user, follow these rules:
 6. **Batch related questions.** Ask up to 4 related questions in one call instead of one at a time.
 7. **Use multiSelect** when choices aren't mutually exclusive (e.g. "Which features do you want?").
 8. **Don't over-ask.** If there's an obvious sensible default, pick it, say so, and keep going.
+
+## Example
+
+Question: "Which styling approach should the new landing page use?"
+- Tailwind CSS (Recommended): fastest to build, matches modern defaults
+- Plain CSS: no dependencies, more manual work
+- CSS Modules: scoped styles per component
+(+ automatic "Other" to type your own)
